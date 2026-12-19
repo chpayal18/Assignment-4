@@ -1,0 +1,243 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #172447;
+    background-color: #f8faff;
+}
+
+
+/* Navigation */
+
+nav {
+    background-color: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 15px;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #172447;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 22px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #333;
+    font-size: 13px;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+    background-color: #2463eb;
+    color: white;
+    padding: 9px 13px;
+    border-radius: 5px;
+}
+
+
+/* Login Hero */
+
+.login-hero {
+    background: linear-gradient(120deg, #293b91, #27327c);
+    color: white;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.login-hero h1 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.login-hero p {
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+
+/* Authentication Section */
+
+.auth-section {
+    max-width: 1050px;
+    margin: 60px auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    align-items: start;
+}
+
+
+/* Authentication Cards */
+
+.auth-card {
+    background-color: white;
+    padding: 35px;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #00000008;
+}
+
+.auth-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.auth-heading h2 {
+    font-size: 25px;
+    color: #172447;
+    margin-bottom: 12px;
+}
+
+.auth-heading p {
+    font-size: 12px;
+    color: #777;
+}
+
+
+/* Form Fields */
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 9px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d5dce8;
+    border-radius: 6px;
+    font-size: 12px;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: #2463eb;
+}
+
+
+/* Login Options */
+
+.login-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 22px;
+    font-size: 11px;
+}
+
+.login-options label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.login-options a {
+    text-decoration: none;
+    color: #2463eb;
+}
+
+
+/* Buttons */
+
+.auth-btn {
+    width: 100%;
+    padding: 13px;
+    background-color: #2463eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+
+/* Account Text */
+
+.account-text {
+    text-align: center;
+    margin-top: 22px;
+    font-size: 12px;
+    color: #777;
+}
+
+.account-text a {
+    color: #2463eb;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+/* Footer */
+
+footer {
+    background-color: #101a2b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+footer p {
+    color: #aab4c5;
+    font-size: 12px;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .auth-section {
+        grid-template-columns: 1fr;
+        max-width: 550px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .login-hero h1 {
+        font-size: 25px;
+    }
+
+    .auth-card {
+        padding: 22px;
+    }
+
+    .login-options {
+        flex-wrap: wrap;
+    }
+
+}

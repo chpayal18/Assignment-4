@@ -1,0 +1,463 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #172447;
+}
+
+
+/* Navigation */
+
+nav {
+    background-color: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 15px;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #172447;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #333;
+    font-size: 13px;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+    background-color: #2463eb;
+    color: white;
+    padding: 9px 13px;
+    border-radius: 5px;
+}
+
+
+/* Admission Hero */
+
+.admission-hero {
+    background: linear-gradient(120deg, #293b91, #27327c);
+    color: white;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.hero-tag {
+    color: #b9d5ff;
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+.admission-hero h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.admission-hero p {
+    font-size: 13px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.hero-btn {
+    display: inline-block;
+    background-color: white;
+    color: #2455e8;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    font-size: 13px;
+}
+
+
+/* Common Section Heading */
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-heading span,
+.form-heading span {
+    display: inline-block;
+    background-color: #e8efff;
+    color: #2463eb;
+    padding: 7px 15px;
+    border-radius: 20px;
+    font-size: 11px;
+    margin-bottom: 15px;
+}
+
+.section-heading h2,
+.form-heading h2 {
+    font-size: 28px;
+    margin-bottom: 12px;
+    color: #172447;
+}
+
+.section-heading p,
+.form-heading p {
+    color: #777;
+    font-size: 13px;
+}
+
+
+/* Admission Information */
+
+.admission-info {
+    background-color: #f8faff;
+    padding: 65px 20px;
+}
+
+.info-container {
+    max-width: 1050px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.info-card {
+    background-color: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 25px;
+}
+
+.info-card h3 {
+    color: #2463eb;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.info-card h4 {
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+.info-card p {
+    font-size: 13px;
+    color: #777;
+    line-height: 1.7;
+}
+
+
+/* Admission Courses */
+
+.admission-courses {
+    padding: 65px 20px;
+    background-color: white;
+}
+
+.admission-course-container {
+    max-width: 1050px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.admission-course {
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 25px;
+    background-color: white;
+    transition: 0.3s;
+}
+
+.admission-course:hover {
+    border-color: #2463eb;
+    box-shadow: 0 5px 15px #00000010;
+}
+
+.admission-course h3 {
+    color: #2463eb;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.admission-course h4 {
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.admission-course p {
+    font-size: 12px;
+    color: #777;
+    line-height: 1.7;
+}
+
+
+/* Admission Form */
+
+.admission-form-section {
+    background-color: #f8faff;
+    padding: 65px 20px;
+}
+
+.form-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.admission-form {
+    max-width: 750px;
+    margin: auto;
+    padding: 35px;
+    background-color: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #00000008;
+}
+
+.form-row {
+    display: flex;
+    gap: 20px;
+}
+
+.form-group {
+    flex: 1;
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 9px;
+    color: #172447;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d5dce8;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #2463eb;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.submit-btn {
+    background-color: #2463eb;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 6px;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+
+/* Why Choose Sunbeam */
+
+.why-sunbeam {
+    padding: 55px 20px;
+    text-align: center;
+    background-color: white;
+}
+
+.why-sunbeam h2 {
+    font-size: 26px;
+    margin-bottom: 30px;
+}
+
+.why-container {
+    max-width: 1000px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.why-container div {
+    padding: 20px;
+    background-color: #f8faff;
+    border-radius: 10px;
+}
+
+.why-container h3 {
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.why-container p {
+    font-size: 13px;
+    color: #555;
+}
+
+
+/* Footer */
+
+footer {
+    background-color: #101a2b;
+    color: white;
+    padding: 45px 10% 15px;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1.3fr 1.3fr;
+    gap: 30px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.footer-box h3 {
+    font-size: 17px;
+    margin-bottom: 18px;
+}
+
+.footer-box h4 {
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.footer-box p {
+    font-size: 11px;
+    color: #aab4c5;
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+
+.footer-box ul {
+    list-style: none;
+}
+
+.footer-box ul li {
+    margin-bottom: 10px;
+}
+
+.footer-box ul li a {
+    text-decoration: none;
+    color: #aab4c5;
+    font-size: 11px;
+}
+
+.footer-box input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    background-color: #1d293c;
+    border: 1px solid #39465b;
+    border-radius: 5px;
+    color: white;
+}
+
+.footer-box button {
+    width: 100%;
+    padding: 10px;
+    background-color: #2463eb;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+/* Copyright */
+
+.copyright {
+    max-width: 1100px;
+    margin: 35px auto 0;
+    padding-top: 18px;
+    border-top: 1px solid #29364a;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.copyright p {
+    font-size: 10px;
+    color: #8995a8;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .info-container,
+    .admission-course-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .why-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr 1fr;
+    }
+
+}
+
+@media (max-width: 500px) {
+
+    .admission-hero h1 {
+        font-size: 27px;
+    }
+
+    .info-container,
+    .admission-course-container,
+    .why-container {
+        grid-template-columns: 1fr;
+    }
+
+    .form-row {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .admission-form {
+        padding: 20px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+    }
+
+    .copyright {
+        flex-direction: column;
+        text-align: center;
+    }
+
+}

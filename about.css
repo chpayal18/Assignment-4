@@ -1,0 +1,526 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #172447;
+}
+
+/* Navigation */
+
+nav {
+    background-color: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 15px;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #172447;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #333;
+    font-size: 13px;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+    background-color: #2463eb;
+    color: white;
+    padding: 9px 13px;
+    border-radius: 5px;
+}
+
+
+/* About Hero */
+
+.about-hero {
+    background: linear-gradient(120deg, #293b91, #27327c);
+    color: white;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.about-hero p:first-child {
+    font-size: 12px;
+    color: #b9d5ff;
+    margin-bottom: 15px;
+}
+
+.about-hero h1 {
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+.about-hero .hero-description {
+    font-size: 13px;
+    line-height: 1.7;
+    max-width: 550px;
+    margin: auto;
+}
+
+
+/* Statistics */
+
+.about-stats {
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    padding: 30px 20px;
+    text-align: center;
+    background-color: white;
+}
+
+.about-stat h2 {
+    color: #2463eb;
+    font-size: 20px;
+}
+
+.about-stat h3 {
+    font-size: 22px;
+    margin: 5px 0;
+}
+
+.about-stat p {
+    font-size: 12px;
+    color: #888;
+}
+
+
+/* Mission and Vision */
+
+.mission-vision {
+    max-width: 900px;
+    margin: 30px auto;
+    display: flex;
+    gap: 20px;
+}
+
+.mission-card,
+.vision-card {
+    flex: 1;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #dce5f3;
+    background-color: #f0f5ff;
+}
+
+.vision-card {
+    background-color: #f1f0ff;
+}
+
+.mission-card h3,
+.vision-card h3 {
+    font-size: 17px;
+    margin-bottom: 15px;
+}
+
+.mission-card p,
+.vision-card p {
+    color: #666;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+
+/* Our Story */
+
+.story,
+.different,
+.campuses {
+    max-width: 900px;
+    margin: 40px auto;
+}
+
+.story h2,
+.different h2,
+.campuses h2 {
+    font-size: 20px;
+    border-left: 3px solid #2463eb;
+    padding-left: 10px;
+    margin-bottom: 20px;
+}
+
+.story-card {
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 25px;
+}
+
+.story-card p {
+    color: #666;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+
+/* What Makes Us Different */
+
+.different-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.different-card {
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 20px;
+    background-color: white;
+}
+
+.different-card h3 {
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.different-card h4 {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.different-card p {
+    color: #777;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+
+/* Campuses */
+
+.campus-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.campus-heading a {
+    color: #2463eb;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+.campus-container {
+    display: flex;
+    gap: 20px;
+}
+
+.campus-card {
+    width: 50%;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: white;
+}
+
+.campus-placeholder {
+    height: 140px;
+    background-color: #dce6f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #334b75;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.campus-details {
+    padding: 15px;
+}
+
+.campus-details h3 {
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.campus-details p {
+    font-size: 11px;
+    color: #777;
+    margin-bottom: 8px;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .about-stats {
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+
+    .mission-vision {
+        flex-direction: column;
+        margin: 25px 20px;
+    }
+
+    .story,
+    .different,
+    .campuses {
+        margin: 30px 20px;
+    }
+
+    .different-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .campus-container {
+        flex-direction: column;
+    }
+
+    .campus-card {
+        width: 100%;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .about-hero h1 {
+        font-size: 26px;
+    }
+
+    .different-container {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    .course-card {
+        width: 90%;
+        max-width: 350px;
+    }
+
+    .excellence {
+        flex-direction: column;
+        padding: 40px 20px;
+    }
+
+    .achievement-container {
+        width: 100%;
+    }
+
+}
+
+
+/* Call To Action Section */
+
+.cta {
+    background: linear-gradient(120deg, #1558ed, #3545e8);
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.cta h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.cta p {
+    font-size: 13px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.cta-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+.explore-btn,
+.contact-btn {
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 6px;
+    font-size: 12px;
+}
+
+.explore-btn {
+    background-color: white;
+    color: #2455e8;
+}
+
+.contact-btn {
+    border: 1px solid white;
+    color: white;
+}
+
+
+/* Footer Section */
+
+footer {
+    background-color: #101a2b;
+    color: white;
+    padding: 45px 10% 15px;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1.3fr 1.3fr;
+    gap: 35px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.footer-box h3 {
+    font-size: 18px;
+    margin-bottom: 18px;
+}
+
+.footer-box h4 {
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.footer-box p {
+    font-size: 11px;
+    color: #aab4c5;
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+
+.footer-box ul {
+    list-style: none;
+}
+
+.footer-box ul li {
+    margin-bottom: 10px;
+}
+
+.footer-box ul li a {
+    text-decoration: none;
+    color: #aab4c5;
+    font-size: 11px;
+}
+
+.footer-box ul li a:hover {
+    color: white;
+}
+
+
+/* Social Links */
+
+.social-links {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.social-links a {
+    text-decoration: none;
+    color: white;
+    background-color: #25344c;
+    padding: 7px 10px;
+    border-radius: 4px;
+    font-size: 12px;
+}
+
+
+/* Newsletter */
+
+.footer-box input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    background-color: #1d293c;
+    border: 1px solid #39465b;
+    border-radius: 5px;
+    color: white;
+    font-size: 11px;
+}
+
+.footer-box button {
+    width: 100%;
+    padding: 10px;
+    background-color: #2463eb;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+/* Copyright */
+
+.copyright {
+    max-width: 1100px;
+    margin: 35px auto 0;
+    padding-top: 18px;
+    border-top: 1px solid #29364a;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.copyright p {
+    font-size: 10px;
+    color: #8995a8;
+}
+
+
+/* Responsive Footer */
+
+@media (max-width: 768px) {
+
+    .footer-container {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .copyright {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .cta h2 {
+        font-size: 24px;
+    }
+
+}
+
+
+/* Small Mobile Screen */
+
+@media (max-width: 480px) {
+
+    .footer-container {
+        grid-template-columns: 1fr;
+    }
+
+    .cta-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+}
